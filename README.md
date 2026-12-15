@@ -16,5 +16,5 @@ mihomo 内核 emoji 图标版改写的 Shadowrocket 配置。
 - `cn` 全量版 10.8 万条对 iOS 太重，使用 `cn-lite`，另有 `cnip` 与
   `GEOIP,CN` 兜底。
 - `applications` 是 PROCESS-NAME 规则，iOS 用不了，未包含。
-- 邮件、代码托管、港银、券商、电报域名集 DustinWin 没有，
-  配置里保留 LingJingMaster / blackmatrix7 上游直链。
+- 旧分流（LingJingMaster / blackmatrix7）已全部去掉，
+  只保留 DustinWin 规则集、地区组与 AND 特殊规则（WebRTC、苹果推送端口）。
