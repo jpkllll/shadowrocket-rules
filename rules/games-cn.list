@@ -1,5 +1,4 @@
 # games-cn converted from DustinWin/ruleset_geodata mihomo-ruleset/games-cn.list
-alibaba.cdn.steampipe.steamcontent.com
 assets1.xboxlive.cn
 assets2.xboxlive.cn
 blzdist-d3.necdn.leihuo.netease.com
@@ -8,18 +7,14 @@ blzdist-hs.necdn.leihuo.netease.com
 blzdist-ow.necdn.leihuo.netease.com
 blzdist-phx.necdn.leihuo.netease.com
 blzdist-wow.necdn.leihuo.netease.com
-cdn-ali.content.steamchina.com
-cdn-qc.content.steamchina.com
-cdn-ws.content.steamchina.com
 dl.delivery.mp.microsoft.com
-dl.steam.clngaa.com
+dl.steam.ksyna.com
 end-api.shallow.ink
 end.shallow.ink
 epicgames-download1-1251447533.file.myqcloud.com
 lv.queniujq.cn
 st-bak.viv.wanwang.space
-st.dl.bscstorage.net
-st.dl.eccdnx.com
+steampipe.steamcontent.tnkjmec.com
 tlu.dl.delivery.mp.microsoft.com
 trts.baishancdnx.cn
 ubisoftconnect.eo-edgefunctions7.com
@@ -112,10 +107,15 @@ xz.pphimalayanrt.com
 .cgyouxi.com
 .changyou.com
 .chunithm.wahlap.com
+.client-update.queniuqe.com
+.cm.steampowered.com
 .codm.com
 .cowlevel.net
+.csgo.com.cn
 .cy.com
+.dl.steam.clngaa.com
 .dobest.com
+.dota2.com.cn
 .duoyi.com
 .duoyigroup.cn
 .duoyiwangluo.com
@@ -153,6 +153,7 @@ xz.pphimalayanrt.com
 .goto-game.org
 .gotolink.net
 .gouhuo.qq.com
+.gstore.val.manlaxy.com
 .gtgres.com
 .guaiku.com
 .guoping123.com
@@ -287,8 +288,16 @@ xz.pphimalayanrt.com
 .skland.net
 .skydweller.cn
 .sl916.com
+.st.dl.bscstorage.net
+.st.dl.eccdnx.com
+.st.dl.pinyuncloud.com
 .steam302.xyz
+.steamchina.com
+.steamcontent.com
+.steampowered.com.8686c.com
 .steampp.net
+.steamstatic.com.8686c.com
+.steamusercontent.com
 .supercellcommunity.cn
 .supercellsupport.cn
 .syxlgame.com
@@ -338,6 +347,7 @@ xz.pphimalayanrt.com
 .werepository.com.cn
 .winegame.net
 .wmsj.cn
+.wmsjsteam.com
 .wmupd.com
 .wo1wan.com
 .wutheringwaves.cn
