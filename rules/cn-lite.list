@@ -131,6 +131,7 @@ dc1-st.ksn.kaspersky-labs.com
 dc1.ksn.kaspersky-labs.com
 dd-cdn.origin-apple.com.akadns.net
 dejavu.apple.com
+device-config.pcms.apple.com
 devimages-cdn.apple.com
 devstreaming-cdn.apple.com
 dg-meta.video.google.com
@@ -1095,6 +1096,11 @@ xtratime.qcomgeo2.com
 .allday.work
 .allhistory.com
 .alloyteam.com
+.allsaints.group
+.allsaints.site
+.allsaints.tv
+.allsaintsm.com
+.allsaintsmusic.com
 .allwinnertech.com
 .allyes.com
 .alookweb.com
@@ -1180,6 +1186,9 @@ xtratime.qcomgeo2.com
 .asklib.com
 .asklink.com
 .asktug.com
+.asofme.com
+.asofone.com
+.asofone.xyz
 .astral-vector.com
 .atatech.org
 .atianqi.com
@@ -1251,6 +1260,7 @@ xtratime.qcomgeo2.com
 .baidupan.com
 .baidupcs.com
 .baidustatic.com
+.baiduyijian.com
 .baiduyuncdn.com
 .baiduyuncdn.net
 .baifae.com
@@ -1300,6 +1310,7 @@ xtratime.qcomgeo2.com
 .bce-cdn.com
 .bce-cdn.net
 .bcebos.com
+.bcehost.com
 .bcelive.com
 .bcfmglobal.com
 .bcvbw.com
@@ -1659,6 +1670,7 @@ xtratime.qcomgeo2.com
 .cczq.net
 .cd120.com
 .cd120.info
+.cddyjy.com
 .cdkeynogap.com
 .cdn.jetbrains.com
 .cdn20.com
@@ -1761,6 +1773,7 @@ xtratime.qcomgeo2.com
 .cfzq.com
 .cg3da.com
 .cgames.com
+.cgsan.com
 .cgws.com
 .cgyouxi.com
 .ch.com
@@ -2026,6 +2039,7 @@ xtratime.qcomgeo2.com
 .cmread.com
 .cn
 .cn-beijing.aliyuncs.com
+.cn-beijing.maas.aliyuncs.com
 .cn-cdn1.skymansion.net
 .cn-chengdu.aliyuncs.com
 .cn-guangzhou.aliyuncs.com
@@ -2192,6 +2206,7 @@ xtratime.qcomgeo2.com
 .cydiabc.top
 .cyol.com
 .cyol.net
+.cysuo.com
 .cyts.com
 .cztv.com
 .cztvcdn.com
@@ -2224,6 +2239,7 @@ xtratime.qcomgeo2.com
 .daojia.com
 .daotudashi.com
 .daovoice.io
+.dashscope.aliyuncs.com
 .dataeye.com
 .datasheet5.com
 .datawindexmarket.com
@@ -2404,6 +2420,7 @@ xtratime.qcomgeo2.com
 .doubanio.com
 .doubao-dev.com
 .doubao.com
+.doubao.link
 .doubaoapps.com
 .doubaocdn.com
 .doubo03.com
@@ -3841,6 +3858,7 @@ xtratime.qcomgeo2.com
 .kcdnvip.com
 .kcttpa.com
 .kd100.com
+.kdgalaxy.com
 .kdslife.com
 .ke.com
 .keboyunxiao.com
@@ -4886,6 +4904,7 @@ xtratime.qcomgeo2.com
 .qianuni.com
 .qianwen.com
 .qianwenai.com
+.qianwenaiapi.com
 .qianxin.com
 .qianxincdn.com
 .qianxuecloud.com
@@ -5536,6 +5555,7 @@ xtratime.qcomgeo2.com
 .tencentcloudapi.com
 .tencentcloudclub.com
 .tencentcloudcr.com
+.tencentcloudmaas.com
 .tencentcloudmarket.com
 .tencentcloudns.com
 .tencentcloudsec.com
@@ -5551,6 +5571,7 @@ xtratime.qcomgeo2.com
 .tencentelasticsearch.com
 .tencentid.com
 .tencentidentity.com
+.tencentmaas.com
 .tencentmiying.com
 .tencentmusic.com
 .tencentproxy.com
@@ -6561,6 +6582,7 @@ xtratime.qcomgeo2.com
 .yinxiang.com
 .yinyuetai.com
 .yinzhaowang.com
+.yiqiaigc.com
 .yiqianbao.com
 .yiqifa.com
 .yiqifa.org
@@ -6855,6 +6877,7 @@ xtratime.qcomgeo2.com
 .zjshulong.com
 .zjstv.com
 .zjxhedu.com
+.zjxingyun.xin
 .zjzs.net
 .zjzsa.com
 .zllinks.com
