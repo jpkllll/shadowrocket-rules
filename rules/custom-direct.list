@@ -1,0 +1,6 @@
+# 手写直连例外（DOMAIN-SET 格式：.domain 为后缀匹配，裸域名为精确匹配）
+# 主配置中引用为 🧰 开发直连 组，默认 DIRECT，可在 App 内切到 🚀 节点选择。
+# 每日同步的 convert.py 不会覆盖本文件。
+# npm/yarn 包仓库：直连更快，yarn install 几百个并发连接走节点易整批失败。
+.npmjs.org
+.yarnpkg.com
